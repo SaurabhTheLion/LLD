@@ -1,6 +1,6 @@
 package SOLID;
 
-public abstract class Bird {
+public class Bird {
     String name;
     int leg;
     int age;
@@ -16,7 +16,7 @@ public abstract class Bird {
     public void sleep(){
         System.out.println("Birds are sleeping");
     }
-    public abstract void fly();
+
     public int getAge() {
         return age;
     }
