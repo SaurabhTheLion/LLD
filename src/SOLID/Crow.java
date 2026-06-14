@@ -1,6 +1,6 @@
 package SOLID;
 
-public class Crow extends Bird{
+public class Crow extends Bird implements Flyable{
     public Crow(String name, int leg, int age) {
         super(name, leg, age);
     }
